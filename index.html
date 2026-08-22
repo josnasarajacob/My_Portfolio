@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Josna Sara Jacob - AI Systems Engineer, Machine Learning Developer & Django Full-Stack Architect. Grounded RAG, Computer Vision (YOLOv8) & Modern Web Applications.">
+  <meta name="keywords" content="Josna Sara Jacob, AI Engineer, Machine Learning, Generative AI, RAG, Django Full Stack, Python, YOLOv8, Computer Vision, Kochi Kerala">
+  <meta name="author" content="Josna Sara Jacob">
+  <meta property="og:title" content="Josna Sara Jacob | AI Systems Architect & Full-Stack Engineer">
+  <meta property="og:description" content="Professional Portfolio of Josna Sara Jacob - Generative AI, Computer Vision, and Django Full-Stack Systems.">
+  <meta property="og:type" content="website">
+
+  <title>Josna Sara Jacob | AI Systems Engineer & Full-Stack Developer</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (Headings), Inter (Body), JetBrains Mono (Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light text-main antialiased">
+
+  <!-- Ambient Light Mesh Background -->
+  <div class="ambient-mesh" aria-hidden="true">
+    <div class="glow-orb glow-blue"></div>
+    <div class="glow-orb glow-brown"></div>
+    <div class="glow-orb glow-slate"></div>
+  </div>
+
+  <!-- Interactive Light Neural Canvas -->
+  <canvas id="neuralCanvas" class="fixed-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar glass-card">
+      <a href="#hero" class="brand-logo" aria-label="Home">
+        <div class="brand-badge">
+          <i data-lucide="cpu"></i>
+        </div>
+        <span class="logo-text">Josna<span class="gradient-text">.ai</span></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link"><span class="nav-idx">01.</span> About</a></li>
+        <li><a href="#skills" class="nav-link"><span class="nav-idx">02.</span> Skills Matrix</a></li>
+        <li><a href="#experience" class="nav-link"><span class="nav-idx">03.</span> Experience</a></li>
+        <li><a href="#projects" class="nav-link"><span class="nav-idx">04.</span> Projects</a></li>
+        <li><a href="#ai-lab" class="nav-link"><span class="nav-idx">05.</span> AI Sandbox</a></li>
+        <li><a href="#contact" class="nav-link"><span class="nav-idx">06.</span> Contact</a></li>
+      </ul>
+
+      <!-- Action Button & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn-primary-sm glow-btn">
+          <span>Get in Touch</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+        <button id="mobileMenuBtn" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <i data-lucide="menu" id="menuIcon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer glass-card">
+      <ul class="mobile-nav-links">
+        <li><a href="#about" class="mobile-link"><i data-lucide="user"></i> About</a></li>
+        <li><a href="#skills" class="mobile-link"><i data-lucide="cpu"></i> Skills Matrix</a></li>
+        <li><a href="#experience" class="mobile-link"><i data-lucide="briefcase"></i> Experience</a></li>
+        <li><a href="#projects" class="mobile-link"><i data-lucide="folder-git-2"></i> Projects</a></li>
+        <li><a href="#ai-lab" class="mobile-link"><i data-lucide="sparkles"></i> AI Sandbox</a></li>
+        <li><a href="#contact" class="mobile-link"><i data-lucide="send"></i> Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="social-icon-btn"><i data-lucide="github"></i></a>
+        <a href="https://linkedin.com/in/josna-sara-jacob/" target="_blank" rel="noopener noreferrer" class="social-icon-btn"><i data-lucide="linkedin"></i></a>
+        <a href="mailto:josnasjacob@gmail.com" class="social-icon-btn"><i data-lucide="mail"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <!-- Status Tag -->
+          <div class="status-tag" data-reveal="fade-up">
+            <span class="status-dot"></span>
+            <span class="status-text">Available for AI Engineering & Full-Stack Roles</span>
+          </div>
+
+          <h1 class="hero-title" data-reveal="fade-up" data-delay="100">
+            Hi, I'm <span class="gradient-text-hero">Josna Sara Jacob</span>
+          </h1>
+
+          <div class="hero-role-wrapper" data-reveal="fade-up" data-delay="200">
+            <span class="role-static">Engineering</span>
+            <span id="typewriterText" class="role-dynamic gradient-text"></span>
+            <span class="cursor-blink">|</span>
+          </div>
+
+          <p class="hero-bio" data-reveal="fade-up" data-delay="300">
+            Detail-oriented BCA graduate & AI Developer with deep hands-on expertise in 
+            <strong>Generative AI (LLMs, RAG, FAISS)</strong>, <strong>Computer Vision (YOLOv8, OpenCV)</strong>, 
+            and <strong>Django/React Full-Stack Architecture</strong>. Proven background in delivering high-accuracy models 
+            and deploying real-world intelligent applications.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-cta-group" data-reveal="fade-up" data-delay="400">
+            <a href="#projects" class="btn-primary glow-btn">
+              <i data-lucide="sparkles"></i>
+              <span>Explore Projects</span>
+            </a>
+            <a href="mailto:josnasjacob@gmail.com" class="btn-secondary">
+              <i data-lucide="mail"></i>
+              <span>Email Me</span>
+            </a>
+            <a href="#skills" class="btn-outline">
+              <i data-lucide="code-2"></i>
+              <span>Tech Stack</span>
+            </a>
+          </div>
+
+          <!-- Key Metrics -->
+          <div class="hero-stats-grid" data-reveal="fade-up" data-delay="500">
+            <div class="stat-card glass-card">
+              <div class="stat-number" data-count="5">0</div>
+              <div class="stat-label">Production AI & Web Projects</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-number" data-count="99">0<span>%</span></div>
+              <div class="stat-label">Model Accuracy & Precision</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-number" data-count="14">0<span>+</span></div>
+              <div class="stat-label">Months Rigorous Internships</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Holographic Interactive Tech Console -->
+        <div class="hero-visual" data-reveal="zoom-in" data-delay="250">
+          <div class="holo-card-container">
+            <div class="holo-card glass-card">
+              <!-- Console Header -->
+              <div class="holo-header">
+                <div class="holo-dots">
+                  <span class="dot-red"></span>
+                  <span class="dot-yellow"></span>
+                  <span class="dot-green"></span>
+                </div>
+                <div class="holo-title">josna_neural_system.py</div>
+                <div class="holo-badge"><i data-lucide="cpu"></i> CUDA: ACTIVE</div>
+              </div>
+
+              <!-- Terminal Code Window -->
+              <div class="code-terminal">
+                <pre><code><span class="code-keyword">import</span> torch
+<span class="code-keyword">from</span> langchain_community.vectorstores <span class="code-keyword">import</span> FAISS
+<span class="code-keyword">from</span> ultralytics <span class="code-keyword">import</span> YOLO
+<span class="code-keyword">from</span> django.http <span class="code-keyword">import</span> JsonResponse
+
+<span class="code-comment"># Initializing Josna's Production AI Engine</span>
+<span class="code-def">class</span> <span class="code-class">AIEngineer</span>:
+    <span class="code-def">def</span> <span class="code-fn">__init__</span>(self):
+        self.domains = [
+            <span class="code-str">"RAG Architecture & FAISS Vector Stores"</span>,
+            <span class="code-str">"YOLOv8 Computer Vision & Dense Detection"</span>,
+            <span class="code-str">"Django + React Full-Stack Solutions"</span>,
+            <span class="code-str">"Google Gemini 1.5 Sentiment Routing"</span>
+        ]
+        self.status = <span class="code-str">"Ready to Deploy"</span>
+
+<span class="code-comment"># System loaded: 0 errors | Model weights synchronized</span>
+<span class="code-print">&gt;&gt;&gt; Ready to engineer real-world business value!</span></code></pre>
+              </div>
+
+              <!-- Structured Floating Tech Badges -->
+              <div class="float-badge badge-rag">
+                <div class="fb-icon"><i data-lucide="database"></i></div>
+                <div class="fb-text">
+                  <strong>FAISS + RAG</strong>
+                  <span>Vector Knowledge Retrieval</span>
+                </div>
+              </div>
+
+              <div class="float-badge badge-vision">
+                <div class="fb-icon"><i data-lucide="scan"></i></div>
+                <div class="fb-text">
+                  <strong>YOLOv8 Vision</strong>
+                  <span>Dense Detection Engine</span>
+                </div>
+              </div>
+
+              <div class="float-badge badge-gemini">
+                <div class="fb-icon"><i data-lucide="sparkles"></i></div>
+                <div class="fb-text">
+                  <strong>Gemini 1.5 Flash</strong>
+                  <span>Sentiment Decision Engine</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll Down">
+        <span class="mouse-icon"><span class="wheel"></span></span>
+        <span>Scroll to Explore</span>
+      </a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-subtitle"><i data-lucide="user"></i> Background & Vision</span>
+          <h2 class="section-title">Architecting the Intersection of <span class="gradient-text">AI & Scalability</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Bio card -->
+          <div class="about-bio-card glass-card" data-reveal="fade-right">
+            <div class="avatar-header">
+              <div class="avatar-glow">
+                <div class="avatar-initials">JSJ</div>
+              </div>
+              <div>
+                <h3 class="name-heading">Josna Sara Jacob</h3>
+                <p class="role-sub">BCA Graduate • Python, AI/ML & Full-Stack Developer</p>
+                <div class="location-badge">
+                  <i data-lucide="map-pin"></i>
+                  <span>Kochi, Kerala, India</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="bio-text">
+              I am an enthusiastic, analytical computer applications graduate with two intensive, full-duration 
+              internships in <strong>Python Data Science / AI</strong> and <strong>Django Full-Stack Web Development</strong> 
+              at Luminar Technolab.
+            </p>
+            <p class="bio-text">
+              My engineering focus is on creating reliable, production-ready AI pipelines that directly solve operational friction. 
+              Whether optimizing <strong>RAG document search with FAISS</strong>, training <strong>YOLOv8 object detection models</strong>, 
+              or architecting sentiment-driven human escalation webhooks with <strong>Google Gemini 1.5 Flash</strong>, I unite statistical rigor with robust web development.
+            </p>
+
+            <!-- Quick Pillars -->
+            <div class="quick-pillars">
+              <div class="qp-item">
+                <div class="qp-icon"><i data-lucide="brain-circuit"></i></div>
+                <div>
+                  <h4>Generative AI & LLMs</h4>
+                  <p>RAG pipelines, FAISS vector embeddings, Prompt Engineering, Gemini API, Hugging Face, Transformers</p>
+                </div>
+              </div>
+              <div class="qp-item">
+                <div class="qp-icon"><i data-lucide="eye"></i></div>
+                <div>
+                  <h4>Deep Learning & Computer Vision</h4>
+                  <p>YOLOv8, CNNs, OpenCV, Transfer Learning, ANN, RNN/LSTM, PyTorch, Scikit-Learn</p>
+                </div>
+              </div>
+              <div class="qp-item">
+                <div class="qp-icon"><i data-lucide="layers"></i></div>
+                <div>
+                  <h4>Full-Stack Architecture</h4>
+                  <p>Django, Django REST Framework, React.js, SQLite/MySQL, Razorpay Gateway, AWS (EC2/S3)</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links-row">
+              <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="social-btn">
+                <i data-lucide="github"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="https://linkedin.com/in/josna-sara-jacob/" target="_blank" rel="noopener noreferrer" class="social-btn">
+                <i data-lucide="linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="mailto:josnasjacob@gmail.com" class="social-btn">
+                <i data-lucide="mail"></i>
+                <span>Email</span>
+              </a>
+              <a href="tel:8289863265" class="social-btn">
+                <i data-lucide="phone"></i>
+                <span>+91 8289863265</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Education & Principles Column -->
+          <div class="about-side-stack">
+            <!-- Education Card -->
+            <div class="glass-card education-card" data-reveal="fade-left">
+              <div class="card-icon-title">
+                <div class="icon-circle"><i data-lucide="graduation-cap"></i></div>
+                <div>
+                  <h3 class="card-title">Education</h3>
+                  <span class="card-subtitle">Academic Foundation</span>
+                </div>
+              </div>
+
+              <div class="edu-content">
+                <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+                <div class="edu-uni">Mahatma Gandhi University, Kottayam, Kerala</div>
+                <div class="edu-tags">
+                  <span class="tech-tag">Computer Science</span>
+                  <span class="tech-tag">Data Structures</span>
+                  <span class="tech-tag">OOP</span>
+                  <span class="tech-tag">Database Systems</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Core Principles Card -->
+            <div class="glass-card principles-card" data-reveal="fade-left" data-delay="100">
+              <div class="card-icon-title">
+                <div class="icon-circle"><i data-lucide="shield-check"></i></div>
+                <div>
+                  <h3 class="card-title">Engineering Tenets</h3>
+                  <span class="card-subtitle">How I build systems</span>
+                </div>
+              </div>
+
+              <div class="tenet-list">
+                <div class="tenet-item">
+                  <span class="tenet-badge">01</span>
+                  <div>
+                    <strong>Data-Grounded Accuracy:</strong>
+                    <span>Eliminating hallucinations through robust vector retrieval, verified context chunks, and validation.</span>
+                  </div>
+                </div>
+                <div class="tenet-item">
+                  <span class="tenet-badge">02</span>
+                  <div>
+                    <strong>Human-in-the-Loop Safeguards:</strong>
+                    <span>Designing smart fallback & escalation systems when AI confidence dips or user sentiment demands human intervention.</span>
+                  </div>
+                </div>
+                <div class="tenet-item">
+                  <span class="tenet-badge">03</span>
+                  <div>
+                    <strong>End-to-End Reliability:</strong>
+                    <span>Delivering clean REST endpoints, structured database schemas, and intuitive web interfaces.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS MATRIX SECTION -->
+    <section id="skills" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-subtitle"><i data-lucide="cpu"></i> Capabilities & Tools</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills Matrix</span></h2>
+          <p class="section-desc">Comprehensive toolkit across AI research, deep learning, data engineering, and modern full-stack development.</p>
+        </div>
+
+        <!-- Skills Filter Bar -->
+        <div class="skills-filter-bar" data-reveal="fade-up" data-delay="100">
+          <button class="filter-tab active" data-filter="all">All Skills</button>
+          <button class="filter-tab" data-filter="genai">Generative AI & LLMs</button>
+          <button class="filter-tab" data-filter="ml-dl">ML & Deep Learning</button>
+          <button class="filter-tab" data-filter="fullstack">Full-Stack & Web</button>
+          <button class="filter-tab" data-filter="tools">Databases & Tools</button>
+        </div>
+
+        <!-- Skills Search Bar -->
+        <div class="skill-search-wrapper" data-reveal="fade-up" data-delay="150">
+          <i data-lucide="search" class="search-icon"></i>
+          <input type="text" id="skillSearchInput" placeholder="Search skills (e.g., YOLO, Django, RAG, PyTorch, FAISS, REST)..." aria-label="Search skills">
+          <span id="skillSearchCount" class="search-counter">Showing 30+ skills</span>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid" id="skillsGrid">
+
+          <!-- Category: Gen AI -->
+          <div class="skill-group-card glass-card" data-category="genai" data-reveal="fade-up">
+            <div class="group-header">
+              <div class="group-icon icon-blue"><i data-lucide="sparkles"></i></div>
+              <div>
+                <h3 class="group-title">Generative AI & LLMs</h3>
+                <span class="group-count">Core Competency</span>
+              </div>
+            </div>
+            <div class="skills-tag-wrap">
+              <div class="tech-tag highlight-tag" data-name="Retrieval-Augmented Generation RAG"><i data-lucide="check"></i> RAG Architecture</div>
+              <div class="tech-tag highlight-tag" data-name="FAISS Vector Database"><i data-lucide="check"></i> FAISS Vector Search</div>
+              <div class="tech-tag" data-name="Google Gemini 1.5 Flash API"><i data-lucide="check"></i> Gemini 1.5 Flash API</div>
+              <div class="tech-tag" data-name="Prompt Engineering"><i data-lucide="check"></i> Prompt Engineering</div>
+              <div class="tech-tag" data-name="Transformers Hugging Face"><i data-lucide="check"></i> Transformers & Hugging Face</div>
+              <div class="tech-tag" data-name="Ollama Local LLMs"><i data-lucide="check"></i> Ollama Local LLMs</div>
+              <div class="tech-tag" data-name="Embeddings Semantic Search"><i data-lucide="check"></i> Semantic Embeddings</div>
+            </div>
+          </div>
+
+          <!-- Category: Deep Learning & Vision -->
+          <div class="skill-group-card glass-card" data-category="ml-dl" data-reveal="fade-up" data-delay="100">
+            <div class="group-header">
+              <div class="group-icon icon-brown"><i data-lucide="eye"></i></div>
+              <div>
+                <h3 class="group-title">Deep Learning & Computer Vision</h3>
+                <span class="group-count">Neural Architectures</span>
+              </div>
+            </div>
+            <div class="skills-tag-wrap">
+              <div class="tech-tag highlight-tag" data-name="YOLOv8 Object Detection"><i data-lucide="check"></i> YOLOv8 (Object Detection)</div>
+              <div class="tech-tag" data-name="OpenCV Computer Vision"><i data-lucide="check"></i> OpenCV Image Processing</div>
+              <div class="tech-tag" data-name="CNN Convolutional Neural Networks"><i data-lucide="check"></i> CNNs & Transfer Learning</div>
+              <div class="tech-tag" data-name="ANN Artificial Neural Networks"><i data-lucide="check"></i> ANN & Deep Networks</div>
+              <div class="tech-tag" data-name="RNN LSTM Recurrent Networks"><i data-lucide="check"></i> RNN & LSTM Sequences</div>
+              <div class="tech-tag" data-name="PyTorch Model Training"><i data-lucide="check"></i> PyTorch</div>
+              <div class="tech-tag" data-name="Model Fine Tuning Optimization"><i data-lucide="check"></i> Fine-Tuning & Evaluation</div>
+            </div>
+          </div>
+
+          <!-- Category: Machine Learning & Data Science -->
+          <div class="skill-group-card glass-card" data-category="ml-dl" data-reveal="fade-up" data-delay="150">
+            <div class="group-header">
+              <div class="group-icon icon-slate"><i data-lucide="bar-chart-3"></i></div>
+              <div>
+                <h3 class="group-title">Machine Learning & Data Science</h3>
+                <span class="group-count">Statistical Modeling</span>
+              </div>
+            </div>
+            <div class="skills-tag-wrap">
+              <div class="tech-tag highlight-tag" data-name="Python Data Science"><i data-lucide="check"></i> Python (Advanced)</div>
+              <div class="tech-tag" data-name="Pandas NumPy"><i data-lucide="check"></i> Pandas & NumPy</div>
+              <div class="tech-tag" data-name="Scikit-Learn ML Algorithms"><i data-lucide="check"></i> Scikit-Learn</div>
+              <div class="tech-tag" data-name="EDA Feature Engineering"><i data-lucide="check"></i> EDA & Feature Engineering</div>
+              <div class="tech-tag" data-name="Data Preprocessing SMOTE"><i data-lucide="check"></i> Preprocessing & SMOTE</div>
+              <div class="tech-tag" data-name="Matplotlib Seaborn Power BI"><i data-lucide="check"></i> Matplotlib, Seaborn & Power BI</div>
+              <div class="tech-tag" data-name="NLP Natural Language Processing"><i data-lucide="check"></i> NLP & Text Classification</div>
+            </div>
+          </div>
+
+          <!-- Category: Full-Stack Web Development -->
+          <div class="skill-group-card glass-card" data-category="fullstack" data-reveal="fade-up" data-delay="200">
+            <div class="group-header">
+              <div class="group-icon icon-blue"><i data-lucide="globe"></i></div>
+              <div>
+                <h3 class="group-title">Full-Stack Web Development</h3>
+                <span class="group-count">Production Systems</span>
+              </div>
+            </div>
+            <div class="skills-tag-wrap">
+              <div class="tech-tag highlight-tag" data-name="Django Full Stack"><i data-lucide="check"></i> Django Framework</div>
+              <div class="tech-tag highlight-tag" data-name="Django REST Framework DRF"><i data-lucide="check"></i> Django REST Framework (DRF)</div>
+              <div class="tech-tag" data-name="React.js Components State"><i data-lucide="check"></i> React.js Frontend</div>
+              <div class="tech-tag" data-name="Streamlit AI Dashboard Apps"><i data-lucide="check"></i> Streamlit AI Apps</div>
+              <div class="tech-tag" data-name="JavaScript ES6 HTML5 CSS3"><i data-lucide="check"></i> JavaScript, HTML5 & CSS3</div>
+              <div class="tech-tag" data-name="Bootstrap UI"><i data-lucide="check"></i> Bootstrap UI</div>
+              <div class="tech-tag" data-name="Razorpay Payment Gateway"><i data-lucide="check"></i> Razorpay Payment Gateway</div>
+            </div>
+          </div>
+
+          <!-- Category: Databases, Cloud & Tools -->
+          <div class="skill-group-card glass-card" data-category="tools" data-reveal="fade-up" data-delay="250">
+            <div class="group-header">
+              <div class="group-icon icon-brown"><i data-lucide="database"></i></div>
+              <div>
+                <h3 class="group-title">Databases, Cloud & Tooling</h3>
+                <span class="group-count">Infrastructure & IDEs</span>
+              </div>
+            </div>
+            <div class="skills-tag-wrap">
+              <div class="tech-tag" data-name="SQL MySQL SQLite Databases"><i data-lucide="check"></i> SQL, MySQL & SQLite</div>
+              <div class="tech-tag" data-name="AWS EC2 S3 IAM Cloud"><i data-lucide="check"></i> AWS (EC2, S3, IAM Basics)</div>
+              <div class="tech-tag" data-name="Git GitHub Version Control"><i data-lucide="check"></i> Git & GitHub</div>
+              <div class="tech-tag" data-name="VS Code PyCharm"><i data-lucide="check"></i> VS Code & PyCharm</div>
+              <div class="tech-tag" data-name="Jupyter Notebook Google Colab"><i data-lucide="check"></i> Jupyter & Google Colab</div>
+              <div class="tech-tag" data-name="Power BI Desktop"><i data-lucide="check"></i> Power BI Desktop</div>
+            </div>
+          </div>
+
+          <!-- Category: Professional Delivery & Teamwork -->
+          <div class="skill-group-card glass-card" data-category="tools" data-reveal="fade-up" data-delay="300">
+            <div class="group-header">
+              <div class="group-icon icon-slate"><i data-lucide="heart-handshake"></i></div>
+              <div>
+                <h3 class="group-title">Professional Delivery</h3>
+                <span class="group-count">Collaboration & Agile</span>
+              </div>
+            </div>
+            <div class="skills-tag-wrap">
+              <div class="tech-tag" data-name="Teamwork Collaboration"><i data-lucide="check"></i> Cross-functional Teamwork</div>
+              <div class="tech-tag" data-name="Problem Solving Analytical"><i data-lucide="check"></i> Analytical Problem Solving</div>
+              <div class="tech-tag" data-name="Quick Learner Adaptability"><i data-lucide="check"></i> High Adaptability & Fast Learner</div>
+              <div class="tech-tag" data-name="Time Management Delivery"><i data-lucide="check"></i> Project Time Management</div>
+              <div class="tech-tag" data-name="Communication Presentation"><i data-lucide="check"></i> Technical Communication</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section-padding">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-subtitle"><i data-lucide="briefcase"></i> Career Journey</span>
+          <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+          <p class="section-desc">Practical industry immersion in machine learning engineering, data analytics, and full-stack software architecture.</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <!-- Timeline Track Line -->
+          <div class="timeline-line"></div>
+
+          <!-- Experience 1 -->
+          <div class="timeline-item" data-reveal="fade-up">
+            <div class="timeline-dot">
+              <i data-lucide="cpu"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="tl-header">
+                <div>
+                  <span class="badge-tag badge-blue">Recent Internship</span>
+                  <h3 class="tl-role">Python Data Science, ML, AI & Power BI Intern</h3>
+                  <div class="tl-company"><i data-lucide="building"></i> Luminar Technolab</div>
+                </div>
+                <div class="tl-period">
+                  <i data-lucide="calendar"></i>
+                  <span>June 2025 – Jan 2026</span>
+                </div>
+              </div>
+
+              <div class="tl-body">
+                <ul class="tl-bullets">
+                  <li>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Built and evaluated end-to-end ML/DL models for <strong>Regression, Classification, Clustering, NLP, ANN, CNN, Computer Vision (OpenCV, YOLOv8)</strong>, and <strong>RNN/LSTM</strong> architectures with fine-tuning.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Conducted comprehensive exploratory data analysis (EDA), feature engineering, preprocessing, and statistical data visualizations utilizing <strong>Pandas, NumPy, Matplotlib, and Seaborn</strong>.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Gained hands-on mastery in modern Generative AI paradigms including <strong>Transformers, Prompt Engineering, LLMs, RAG, Ollama, Hugging Face</strong>, and built interactive dashboards in <strong>Power BI Desktop</strong>.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Configured and hosted AI applications on <strong>AWS infrastructure (EC2, S3, IAM)</strong> and streamlined team collaboration via <strong>Git / GitHub</strong>.</span>
+                  </li>
+                </ul>
+
+                <div class="tl-tech-stack">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">YOLOv8</span>
+                  <span class="tech-tag">RAG & FAISS</span>
+                  <span class="tech-tag">Transformers</span>
+                  <span class="tech-tag">OpenCV</span>
+                  <span class="tech-tag">PyTorch</span>
+                  <span class="tech-tag">AWS EC2/S3</span>
+                  <span class="tech-tag">Power BI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience 2 -->
+          <div class="timeline-item" data-reveal="fade-up" data-delay="150">
+            <div class="timeline-dot">
+              <i data-lucide="layers"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="tl-header">
+                <div>
+                  <span class="badge-tag badge-brown">Full-Stack Web</span>
+                  <h3 class="tl-role">Python Django Full Stack Web Development Intern</h3>
+                  <div class="tl-company"><i data-lucide="building"></i> Luminar Technolab</div>
+                </div>
+                <div class="tl-period">
+                  <i data-lucide="calendar"></i>
+                  <span>Jul 2024 – Feb 2025</span>
+                </div>
+              </div>
+
+              <div class="tl-body">
+                <ul class="tl-bullets">
+                  <li>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Engineered robust web applications with <strong>Python & Django</strong>, managing ORM schemas, MVT architecture, custom middleware, user authentication, and SQLite databases.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Implemented <strong>Django REST Framework (DRF)</strong> endpoints for scalable RESTful APIs with secure token authentication and CRUD operations.</span>
+                  </li>
+                  <li>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Developed dynamic frontend interfaces using <strong>ReactJS</strong>, handling component lifecycles, state management, client-side routing, and seamless API integrations.</span>
+                  </li>
+                </ul>
+
+                <div class="tl-tech-stack">
+                  <span class="tech-tag">Django</span>
+                  <span class="tech-tag">Django REST Framework</span>
+                  <span class="tech-tag">React.js</span>
+                  <span class="tech-tag">SQLite</span>
+                  <span class="tech-tag">REST APIs</span>
+                  <span class="tech-tag">Bootstrap</span>
+                  <span class="tech-tag">Git</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SHOWCASE SECTION -->
+    <section id="projects" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-subtitle"><i data-lucide="sparkles"></i> Featured Portfolio</span>
+          <h2 class="section-title">AI & Full-Stack <span class="gradient-text">Project Showcase</span></h2>
+          <p class="section-desc">Production AI systems, computer vision pipelines, and full-stack enterprise web platforms built with rigorous engineering.</p>
+        </div>
+
+        <!-- Project Filter Tabs -->
+        <div class="project-filters" data-reveal="fade-up" data-delay="100">
+          <button class="filter-tab active" data-filter="all">All Projects (5)</button>
+          <button class="filter-tab" data-filter="genai">GenAI & RAG</button>
+          <button class="filter-tab" data-filter="vision">Computer Vision & DL</button>
+          <button class="filter-tab" data-filter="ml">Machine Learning</button>
+          <button class="filter-tab" data-filter="fullstack">Web & E-Commerce</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- PROJECT 1: Employee Management System with AI Chatbot (RAG-Based) -->
+          <article class="project-card glass-card" data-category="genai fullstack" data-reveal="fade-up">
+            <div class="proj-banner bg-gradient-genai">
+              <div class="proj-badge-top">
+                <span class="badge-featured"><i data-lucide="star"></i> Flagship RAG</span>
+                <span class="badge-tag badge-white">Full-Stack AI</span>
+              </div>
+              <div class="proj-graphic">
+                <div class="rag-visual-mesh">
+                  <div class="rag-node"><i data-lucide="database"></i><span>FAISS Vector DB</span></div>
+                  <div class="rag-arrow">&rarr;</div>
+                  <div class="rag-node"><i data-lucide="message-square"></i><span>Employee AI</span></div>
+                  <div class="rag-arrow">&rarr;</div>
+                  <div class="rag-node"><i data-lucide="file-check-2"></i><span>Policy / Payroll</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="proj-content">
+              <div class="proj-meta">
+                <span class="proj-category">Generative AI • RAG • Django</span>
+              </div>
+              <h3 class="proj-title">Employee Management System with AI Chatbot (RAG-Based)</h3>
+              <p class="proj-summary">
+                An enterprise employee management system integrated with an intelligent RAG-driven AI chatbot that executes real-time database queries and retrieves company policy documents.
+              </p>
+
+              <div class="proj-feature-list">
+                <div class="pf-item"><i data-lucide="check"></i> <strong>RAG Pipeline:</strong> FAISS vector store indexing HR policies for hallucination-free answers.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Real-time DB Sync:</strong> Live salary calculation, payslip PDF generation, inquiries & notifications.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Admin Hub:</strong> Role-based access control, secure authentication, and inquiry resolution.</div>
+              </div>
+
+              <div class="proj-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">FAISS</span>
+                <span class="tech-tag">RAG</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+
+              <div class="proj-actions">
+                <button class="btn-proj-primary open-demo-btn" data-project="ems-rag">
+                  <i data-lucide="play"></i>
+                  <span>Architecture Modal</span>
+                </button>
+                <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="btn-proj-secondary">
+                  <i data-lucide="github"></i>
+                  <span>Code</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: SmartAssist - Automated AI & Human Escalation Platform -->
+          <article class="project-card glass-card" data-category="genai fullstack" data-reveal="fade-up" data-delay="100">
+            <div class="proj-banner bg-gradient-smartassist">
+              <div class="proj-badge-top">
+                <span class="badge-featured"><i data-lucide="sparkles"></i> Gemini 1.5 Flash</span>
+                <span class="badge-tag badge-white">Hybrid Support</span>
+              </div>
+              <div class="proj-graphic">
+                <div class="sentiment-meter-preview">
+                  <div class="sentiment-bar">
+                    <span class="sentiment-fill"></span>
+                  </div>
+                  <div class="sentiment-labels">
+                    <span>AI Resolved (92%)</span>
+                    <span class="text-rose">Human Escalation (8%)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="proj-content">
+              <div class="proj-meta">
+                <span class="proj-category">Google Gemini API • Sentiment Engine • React</span>
+              </div>
+              <h3 class="proj-title">SmartAssist – Automated AI & Human Escalation Platform</h3>
+              <p class="proj-summary">
+                Full-stack RAG-inspired support platform harnessing Google Gemini 1.5 Flash to automate high-accuracy resolutions while continuously evaluating user sentiment for seamless human escalation.
+              </p>
+
+              <div class="proj-feature-list">
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Grounded LLM:</strong> Grounded responses with low latency using Gemini 1.5 Flash API.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Sentiment Engine:</strong> Real-time emotion & frustration scoring triggering human agent handoff.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Modern Frontend:</strong> React.js dynamic ticketing interface with Django REST Framework backend.</div>
+              </div>
+
+              <div class="proj-tech-tags">
+                <span class="tech-tag">Google Gemini 1.5 Flash</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">DRF</span>
+                <span class="tech-tag">Sentiment NLP</span>
+                <span class="tech-tag">SQLite</span>
+              </div>
+
+              <div class="proj-actions">
+                <button class="btn-proj-primary open-demo-btn" data-project="smartassist">
+                  <i data-lucide="play"></i>
+                  <span>Test Escalation</span>
+                </button>
+                <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="btn-proj-secondary">
+                  <i data-lucide="github"></i>
+                  <span>Code</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Retail Shelf Auditor - Deep Learning Application -->
+          <article class="project-card glass-card" data-category="vision" data-reveal="fade-up" data-delay="150">
+            <div class="proj-banner bg-gradient-cv">
+              <div class="proj-badge-top">
+                <span class="badge-featured"><i data-lucide="eye"></i> YOLOv8 + PyTorch</span>
+                <span class="badge-tag badge-white">Computer Vision</span>
+              </div>
+              <div class="proj-graphic">
+                <div class="cv-bounding-preview">
+                  <div class="bbox-box b1"><span class="bbox-tag">Product #1 (98.4%)</span></div>
+                  <div class="bbox-box b2"><span class="bbox-tag">Product #2 (97.1%)</span></div>
+                  <div class="bbox-box b3 out-of-stock"><span class="bbox-tag">Stock Gap Detected</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="proj-content">
+              <div class="proj-meta">
+                <span class="proj-category">YOLOv8 • OpenCV • Streamlit • Transfer Learning</span>
+              </div>
+              <h3 class="proj-title">Retail Shelf Auditor – Computer Vision System</h3>
+              <p class="proj-summary">
+                YOLOv8 CNN-based vision pipeline for retail analytics. Automates dense product detection, SKU counts, and detects out-of-stock shelf gaps utilizing transfer learning on SKU110K.
+              </p>
+
+              <div class="proj-feature-list">
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Dense Detection:</strong> Custom fine-tuned YOLOv8 model capable of detecting tightly packed retail items.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Stock Analytics:</strong> Real-time empty shelf & stockout detection with visual metrics.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Interactive Deployment:</strong> Instant image & video upload inference via Streamlit UI.</div>
+              </div>
+
+              <div class="proj-tech-tags">
+                <span class="tech-tag">YOLOv8</span>
+                <span class="tech-tag">PyTorch</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">CNNs</span>
+                <span class="tech-tag">SKU110K</span>
+                <span class="tech-tag">Streamlit</span>
+              </div>
+
+              <div class="proj-actions">
+                <button class="btn-proj-primary open-demo-btn" data-project="retail-auditor">
+                  <i data-lucide="play"></i>
+                  <span>Simulate CV Scan</span>
+                </button>
+                <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="btn-proj-secondary">
+                  <i data-lucide="github"></i>
+                  <span>Code</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: Heart Disease Prediction System - Machine Learning -->
+          <article class="project-card glass-card" data-category="ml" data-reveal="fade-up" data-delay="200">
+            <div class="proj-banner bg-gradient-health">
+              <div class="proj-badge-top">
+                <span class="badge-featured"><i data-lucide="activity"></i> Scikit-Learn</span>
+                <span class="badge-tag badge-white">Clinical ML</span>
+              </div>
+              <div class="proj-graphic">
+                <div class="ecg-wave-preview">
+                  <div class="ecg-line"></div>
+                  <div class="metric-dial">
+                    <span class="dial-val">96.8%</span>
+                    <span class="dial-lbl">Predictive Accuracy</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="proj-content">
+              <div class="proj-meta">
+                <span class="proj-category">Machine Learning • SMOTE • Streamlit</span>
+              </div>
+              <h3 class="proj-title">Heart Disease Prediction System</h3>
+              <p class="proj-summary">
+                End-to-end diagnostic ML system that compares multiple classification algorithms with class balancing (SMOTE), statistical scaling, and real-time medical risk scoring.
+              </p>
+
+              <div class="proj-feature-list">
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Model Comparison:</strong> Evaluated Random Forest, Logistic Regression, and SVM for top AUC score.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Data Balancing:</strong> Implemented SMOTE techniques to resolve medical dataset imbalance.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Streamlit Web App:</strong> Interactive sliders for clinical markers with instant risk interpretation.</div>
+              </div>
+
+              <div class="proj-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Scikit-Learn</span>
+                <span class="tech-tag">SMOTE</span>
+                <span class="tech-tag">Pandas / NumPy</span>
+                <span class="tech-tag">Matplotlib / Seaborn</span>
+                <span class="tech-tag">Streamlit</span>
+              </div>
+
+              <div class="proj-actions">
+                <button class="btn-proj-primary open-demo-btn" data-project="heart-disease">
+                  <i data-lucide="play"></i>
+                  <span>Test Clinical Model</span>
+                </button>
+                <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="btn-proj-secondary">
+                  <i data-lucide="github"></i>
+                  <span>Code</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 5: BigMart - E-Commerce Website -->
+          <article class="project-card glass-card" data-category="fullstack" data-reveal="fade-up" data-delay="250">
+            <div class="proj-banner bg-gradient-commerce">
+              <div class="proj-badge-top">
+                <span class="badge-featured"><i data-lucide="shopping-bag"></i> Django + Razorpay</span>
+                <span class="badge-tag badge-white">E-Commerce</span>
+              </div>
+              <div class="proj-graphic">
+                <div class="commerce-mockup">
+                  <div class="cart-badge"><i data-lucide="shield-check"></i> Razorpay Verified</div>
+                  <div class="order-badge">Instant Checkout</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="proj-content">
+              <div class="proj-meta">
+                <span class="proj-category">Python • Django • Razorpay • Full-Stack</span>
+              </div>
+              <h3 class="proj-title">BigMart – Full-Stack E-Commerce Website</h3>
+              <p class="proj-summary">
+                Scalable Django e-commerce platform with dynamic product catalog, inventory tracking, shopping cart, user authentication, and secure Razorpay payment gateway integration.
+              </p>
+
+              <div class="proj-feature-list">
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Payment Integration:</strong> Seamless Razorpay transactions with payment verification webhooks.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>Admin Dashboard:</strong> Comprehensive order processing, product catalogs, and category management.</div>
+                <div class="pf-item"><i data-lucide="check"></i> <strong>User Experience:</strong> Responsive shopping cart, order history, and instant billing generation.</div>
+              </div>
+
+              <div class="proj-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">Razorpay</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+
+              <div class="proj-actions">
+                <button class="btn-proj-primary open-demo-btn" data-project="bigmart">
+                  <i data-lucide="play"></i>
+                  <span>Architecture Flow</span>
+                </button>
+                <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="btn-proj-secondary">
+                  <i data-lucide="github"></i>
+                  <span>Code</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE AI ARCHITECTURE SANDBOX -->
+    <section id="ai-lab" class="section-padding">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-subtitle"><i data-lucide="terminal"></i> Live Interactive Sandbox</span>
+          <h2 class="section-title">Interactive <span class="gradient-text">AI Architecture Lab</span></h2>
+          <p class="section-desc">Test how Josna structures RAG pipelines, sentiment escalation triggers, and CV pipelines right inside your browser.</p>
+        </div>
+
+        <div class="ai-lab-wrapper glass-card" data-reveal="fade-up" data-delay="100">
+          <!-- Sandbox Tabs -->
+          <div class="lab-tabs">
+            <button class="lab-tab-btn active" data-tab="rag-sim"><i data-lucide="database"></i> RAG + FAISS Pipeline</button>
+            <button class="lab-tab-btn" data-tab="sentiment-sim"><i data-lucide="gauge"></i> Gemini Sentiment Escalation</button>
+            <button class="lab-tab-btn" data-tab="cv-sim"><i data-lucide="scan"></i> YOLOv8 Vision Inference</button>
+          </div>
+
+          <!-- TAB 1: RAG Simulation -->
+          <div class="lab-panel active" id="rag-sim">
+            <div class="lab-panel-grid">
+              <div class="lab-controls">
+                <h4 class="lab-heading"><i data-lucide="sparkles"></i> Test RAG Query on HR Policy & Payroll</h4>
+                <p class="lab-sub">Select a query to observe FAISS vector distance search and grounded response synthesis:</p>
+                
+                <div class="query-samples">
+                  <button class="query-box" data-query="How does annual leave policy and carryover work?">📅 Annual Leave & Carryover Policy</button>
+                  <button class="query-box" data-query="How is monthly salary and payslip calculated?">💰 Salary Calculation & Deductions</button>
+                  <button class="query-box" data-query="What is the health insurance and maternity benefit?">🏥 Health Insurance Coverage</button>
+                </div>
+
+                <div class="custom-query-input">
+                  <input type="text" id="ragCustomInput" placeholder="Or type your own custom query..." value="How does annual leave policy and carryover work?">
+                  <button id="runRagBtn" class="btn-primary-sm glow-btn"><i data-lucide="zap"></i> Run Vector Query</button>
+                </div>
+              </div>
+
+              <div class="lab-output glass-card">
+                <div class="output-header">
+                  <div class="output-status"><span class="pulse-dot"></span> FAISS Vector Pipeline Output</div>
+                  <span class="latency-badge"><i data-lucide="timer"></i> 14ms Retrieval</span>
+                </div>
+                <div class="output-content" id="ragOutputDisplay">
+                  <div class="rag-step">
+                    <span class="step-num">Step 1:</span> Generating Dense Embeddings (dim=768) via Transformer Encoder...
+                  </div>
+                  <div class="rag-step">
+                    <span class="step-num">Step 2:</span> FAISS Index FlatL2 Vector Distance Search on policy_embeddings.bin...
+                  </div>
+                  <div class="rag-retrieved-card">
+                    <strong>[Retrieved Context Chunk #42 - Relevance: 98.4%]</strong>
+                    <p>"Employees are entitled to 18 paid annual leaves per calendar year. A maximum of 6 unused leaves can be carried over to the next financial year."</p>
+                  </div>
+                  <div class="rag-response">
+                    <strong>Synthesized AI Response:</strong>
+                    <p>According to the company HR policy, full-time employees receive 18 days of paid annual leave annually. Up to 6 accrued unused days automatically carry forward to the subsequent financial year.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: Sentiment Escalation Simulation -->
+          <div class="lab-panel" id="sentiment-sim">
+            <div class="lab-panel-grid">
+              <div class="lab-controls">
+                <h4 class="lab-heading"><i data-lucide="gauge"></i> Test Gemini Sentiment & Escalation Engine</h4>
+                <p class="lab-sub">Select or type a customer interaction to analyze real-time sentiment scoring:</p>
+                
+                <div class="query-samples">
+                  <button class="query-box" data-sentiment="positive" data-text="Thank you! The AI chatbot resolved my payslip issue in seconds. Excellent service.">😊 Positive Feedback</button>
+                  <button class="query-box" data-sentiment="neutral" data-text="Can you check when my profile update will be approved by the admin?">😐 Neutral Status Inquiry</button>
+                  <button class="query-box" data-sentiment="negative" data-text="This is ridiculous! My salary calculation has been incorrect for 3 days and nobody responded!">😡 High-Friction Frustration</button>
+                </div>
+
+                <div class="custom-query-input">
+                  <textarea id="sentimentInput" rows="2" class="sentiment-textarea">This is ridiculous! My salary calculation has been incorrect for 3 days and nobody responded!</textarea>
+                  <button id="runSentimentBtn" class="btn-primary-sm glow-btn"><i data-lucide="activity"></i> Analyze Sentiment & Route</button>
+                </div>
+              </div>
+
+              <div class="lab-output glass-card">
+                <div class="output-header">
+                  <div class="output-status"><span class="pulse-dot"></span> Escalation Decision Engine</div>
+                  <span class="latency-badge" id="sentimentBadge"><i data-lucide="alert-circle"></i> Friction: HIGH (0.94)</span>
+                </div>
+                <div class="output-content" id="sentimentOutputDisplay">
+                  <div class="sentiment-meter-box">
+                    <div class="meter-labels">
+                      <span>Sentiment Score: <strong class="text-rose" id="sentimentScoreText">-0.88 (Angry / Frustrated)</strong></span>
+                      <span class="badge-escalate" id="escalationStatusBadge">🚨 ESCALATE TO SENIOR HUMAN AGENT</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-bar bar-danger" id="sentimentProgressBar" style="width: 92%;"></div>
+                    </div>
+                  </div>
+                  <div class="escalation-routing-box">
+                    <p><strong>Routing Decision:</strong> Bypassed automated bot. Routed priority ticket #8491 directly to Tier-2 Payroll Specialist with context summary attached.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: YOLOv8 Vision Inference Simulation -->
+          <div class="lab-panel" id="cv-sim">
+            <div class="lab-panel-grid">
+              <div class="lab-controls">
+                <h4 class="lab-heading"><i data-lucide="scan"></i> YOLOv8 Computer Vision Shelf Scan</h4>
+                <p class="lab-sub">Select a simulated shelf camera feed to execute bounding box inference:</p>
+
+                <div class="query-samples">
+                  <button class="query-box active" data-cv="shelf1">🥫 Grocery Shelf #1 (Full Stock)</button>
+                  <button class="query-box" data-cv="shelf2">🥤 Beverage Cooler (Stock Gap)</button>
+                  <button class="query-box" data-cv="shelf3">📦 Dense SKU Retail (SKU110K)</button>
+                </div>
+
+                <button id="runCvScanBtn" class="btn-primary-sm glow-btn"><i data-lucide="refresh-cw"></i> Re-Run Inference</button>
+              </div>
+
+              <div class="lab-output glass-card">
+                <div class="cv-interactive-view" id="cvInteractiveCanvas">
+                  <div class="cv-overlay-screen" id="cvScreen">
+                    <div class="cv-detected-item cv-item-1"><span class="cv-label">SKU #812 (98.9%)</span></div>
+                    <div class="cv-detected-item cv-item-2"><span class="cv-label">SKU #813 (96.5%)</span></div>
+                    <div class="cv-detected-item cv-item-3"><span class="cv-label">SKU #814 (97.8%)</span></div>
+                    <div class="cv-detected-item cv-gap"><span class="cv-label-gap">OUT OF STOCK (Gap)</span></div>
+                  </div>
+                  <div class="cv-stats-row">
+                    <span><i data-lucide="box"></i> Detected Objects: <strong id="cvObjectCount">18 Items</strong></span>
+                    <span><i data-lucide="alert-triangle"></i> Gaps: <strong class="text-rose" id="cvGapCount">1 Out-of-Stock</strong></span>
+                    <span><i data-lucide="zap"></i> Inference: <strong>9.2ms (YOLOv8n)</strong></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & FOOTER SECTION -->
+    <section id="contact" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-subtitle"><i data-lucide="send"></i> Initiate Connection</span>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Extraordinary</span></h2>
+          <p class="section-desc">Open to Full-Time Roles, AI Engineering Opportunities, and High-Impact Collaborations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info-card glass-card" data-reveal="fade-right">
+            <h3 class="contact-info-title">Direct Contact</h3>
+            <p class="contact-info-desc">Feel free to reach out directly via email, phone, or LinkedIn. I typically respond within 24 hours.</p>
+
+            <div class="contact-methods">
+              <a href="mailto:josnasjacob@gmail.com" class="c-method-item">
+                <div class="c-icon"><i data-lucide="mail"></i></div>
+                <div>
+                  <span class="c-label">Email</span>
+                  <span class="c-val">josnasjacob@gmail.com</span>
+                </div>
+                <button class="copy-btn" data-copy="josnasjacob@gmail.com" title="Copy Email" aria-label="Copy Email">
+                  <i data-lucide="copy"></i>
+                </button>
+              </a>
+
+              <a href="tel:8289863265" class="c-method-item">
+                <div class="c-icon"><i data-lucide="phone"></i></div>
+                <div>
+                  <span class="c-label">Phone</span>
+                  <span class="c-val">+91 8289863265</span>
+                </div>
+                <button class="copy-btn" data-copy="8289863265" title="Copy Phone Number" aria-label="Copy Phone">
+                  <i data-lucide="copy"></i>
+                </button>
+              </a>
+
+              <a href="https://linkedin.com/in/josna-sara-jacob/" target="_blank" rel="noopener noreferrer" class="c-method-item">
+                <div class="c-icon"><i data-lucide="linkedin"></i></div>
+                <div>
+                  <span class="c-label">LinkedIn</span>
+                  <span class="c-val">linkedin.com/in/josna-sara-jacob</span>
+                </div>
+                <i data-lucide="external-link" class="ext-icon"></i>
+              </a>
+
+              <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="c-method-item">
+                <div class="c-icon"><i data-lucide="github"></i></div>
+                <div>
+                  <span class="c-label">GitHub</span>
+                  <span class="c-val">github.com/josnasarajacob</span>
+                </div>
+                <i data-lucide="external-link" class="ext-icon"></i>
+              </a>
+
+              <div class="c-method-item non-clickable">
+                <div class="c-icon"><i data-lucide="map-pin"></i></div>
+                <div>
+                  <span class="c-label">Location</span>
+                  <span class="c-val">Kochi, Kerala, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Download / Action Box -->
+            <div class="resume-cta-box">
+              <div>
+                <strong>Curriculum Vitae</strong>
+                <p>Download structured PDF resume</p>
+              </div>
+              <button id="downloadResumeBtn" class="btn-primary-sm glow-btn">
+                <i data-lucide="download"></i>
+                <span>Resume</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-card glass-card" data-reveal="fade-left">
+            <h3 class="contact-form-title">Send a Direct Message</h3>
+            <form id="contactForm" class="c-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="userName">Your Name <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i data-lucide="user" class="input-icon"></i>
+                    <input type="text" id="userName" name="name" required placeholder="John Doe">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="userEmail">Your Email <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="email" id="userEmail" name="email" required placeholder="john@example.com">
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="userSubject">Subject <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i data-lucide="tag" class="input-icon"></i>
+                  <input type="text" id="userSubject" name="subject" required placeholder="Project Collaboration / Job Opportunity">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="userMessage">Message <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i data-lucide="message-square" class="input-icon textarea-icon"></i>
+                  <textarea id="userMessage" name="message" rows="4" required placeholder="Hi Josna, I reviewed your AI projects and would love to discuss..."></textarea>
+                </div>
+              </div>
+
+              <button type="submit" id="submitFormBtn" class="btn-primary glow-btn w-full">
+                <i data-lucide="send"></i>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Project Modal -->
+  <div id="projectModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog glass-card">
+      <button id="closeModalBtn" class="modal-close" aria-label="Close Modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div id="modalBody" class="modal-body-content">
+        <!-- Dynamically populated via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <a href="#hero" class="brand-logo">
+          <div class="brand-badge">
+            <i data-lucide="cpu"></i>
+          </div>
+          <span class="logo-text">Josna<span class="gradient-text">.ai</span></span>
+        </a>
+        <p class="footer-tagline">Architecting intelligent, production-ready AI & full-stack software systems.</p>
+      </div>
+
+      <div class="footer-center">
+        <p>&copy; <span id="currentYear"></span> Josna Sara Jacob. All rights reserved.</p>
+        <p class="footer-built">Engineered with Precision • Modern Semantic HTML, CSS & JavaScript</p>
+      </div>
+
+      <div class="footer-right">
+        <a href="https://github.com/josnasarajacob" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a href="https://linkedin.com/in/josna-sara-jacob/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        <a href="mailto:josnasjacob@gmail.com" class="social-icon-btn" aria-label="Email"><i data-lucide="mail"></i></a>
+        <a href="#hero" class="back-to-top" aria-label="Back to top"><i data-lucide="arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Interaction Script -->
+  <script src="script.js"></script>
+</body>
+</html>
