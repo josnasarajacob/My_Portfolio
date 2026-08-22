@@ -778,22 +778,58 @@ function initContactFormAndCopy() {
         return;
       }
 
-      // Simulate sending
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.innerHTML = `<i data-lucide="loader-2" class="spin"></i> Sending message...`;
         if (window.lucide) window.lucide.createIcons();
       }
 
-      setTimeout(() => {
-        showToast(`Thank you ${name}! Your message has been received. I'll get back to you promptly.`, 'success');
-        contactForm.reset();
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = `<i data-lucide="send"></i> <span>Send Message</span>`;
-          if (window.lucide) window.lucide.createIcons();
-        }
-      }, 1200);
+      // Check if WordPress AJAX endpoint is available
+      if (window.josnaPortfolioAjax && window.josnaPortfolioAjax.ajaxUrl) {
+        const formData = new FormData();
+        formData.append('action', 'josna_submit_enquiry');
+        formData.append('nonce', window.josnaPortfolioAjax.nonce);
+        formData.append('name', name);
+        formData.append('email', email);
+        formData.append('subject', subject);
+        formData.append('message', message);
+
+        fetch(window.josnaPortfolioAjax.ajaxUrl, {
+          method: 'POST',
+          body: formData
+        })
+        .then(res => res.json())
+        .then(data => {
+          if (data.success) {
+            showToast(data.data.message || `Thank you ${name}! Your enquiry has been sent.`, 'success');
+            contactForm.reset();
+          } else {
+            showToast(data.data && data.data.message ? data.data.message : 'Error sending message. Please try again.', 'info');
+          }
+        })
+        .catch(err => {
+          console.error(err);
+          showToast('Failed to send enquiry. Please check your connection.', 'info');
+        })
+        .finally(() => {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = `<i data-lucide="send"></i> <span>Send Message</span>`;
+            if (window.lucide) window.lucide.createIcons();
+          }
+        });
+      } else {
+        // Fallback simulation for static standalone preview
+        setTimeout(() => {
+          showToast(`Thank you ${name}! Your message has been received. I'll get back to you promptly.`, 'success');
+          contactForm.reset();
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = `<i data-lucide="send"></i> <span>Send Message</span>`;
+            if (window.lucide) window.lucide.createIcons();
+          }
+        }, 1200);
+      }
     });
   }
 
